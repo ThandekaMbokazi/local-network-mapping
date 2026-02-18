@@ -1,4 +1,4 @@
-# Network Mapping and Connectivity Troubleshooting Report
+# Network Mapping & Connectivity Analysis
 ### Course: The Bits and Bytes of Computer Networking
 
 ## 1. Project Overview
